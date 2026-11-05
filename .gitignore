@@ -1,0 +1,101 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+# macOS
+.DS_Store
+._*
+# Linux
+*~
+.directory
+
+# Editors / IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/c_cpp_properties.json
+.idea/
+*.swp
+*.swo
+*.code-workspace
+.history/
+
+# Backup & autosave
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+*~
+_autosave-*
+\#auto_saved_files\#
+*.lck
+~*.lck
+
+# Cache
+fp-info-cache
+*.kicad_prl
+*-cache.lib
+*.cache
+
+# DRC/ERC
+*-drc.rpt
+*-erc.rpt
+*.rpt
+
+# Netlist
+*.net
+
+# Output sản xuất (Gerber, drill, BOM, CPL...) - tạo lại được từ KiCad.
+
+# Archive project
+**/Smart_Speaker_*.zip
+
+# IDF
+build/
+build_*/
+sdkconfig.old
+managed_components/
+dependencies.lock.bak
+.cache/
+compile_commands.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.h
+secret.h
+credentials.h
+wifi_config.h
+*_secrets.h
+*.pem
+*.key
+*.crt
+!**/certs/*.example.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Audio test, log
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# lck files
+~$*
+*.~lock.*#

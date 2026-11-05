@@ -1,0 +1,1721 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "00ec1044-41ca-48a0-8673-9e5e6310a293")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+		)
+	)
+	(junction
+		(at 102.87 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2fa3f98-19cf-4c3e-a574-8b16665e406e")
+	)
+	(junction
+		(at 105.41 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2615363-9abd-4d5e-997c-30a3da049115")
+	)
+	(junction
+		(at 102.87 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa12372d-b4b6-42a4-b8d5-fcc4dbab6f86")
+	)
+	(wire
+		(pts
+			(xy 198.12 134.874) (xy 198.12 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b634354-0ac7-47e4-8f4a-fa28473473b5")
+	)
+	(wire
+		(pts
+			(xy 138.43 40.64) (xy 138.43 48.514)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b95330c-0972-4482-8e36-f0af60e96100")
+	)
+	(wire
+		(pts
+			(xy 210.82 40.64) (xy 210.82 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d713fb0-98db-4eae-b051-37244819846f")
+	)
+	(wire
+		(pts
+			(xy 99.06 138.43) (xy 115.824 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f8616b9-445c-48f8-8350-283f356c59a1")
+	)
+	(wire
+		(pts
+			(xy 102.87 152.4) (xy 198.12 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10a5803d-3bbf-4f35-91af-d8c293af064b")
+	)
+	(wire
+		(pts
+			(xy 99.06 129.54) (xy 115.824 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15b1a843-eb28-4878-93e8-c305b1e48fa8")
+	)
+	(wire
+		(pts
+			(xy 165.862 124.714) (xy 182.626 124.714)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16960ddb-7a8f-4040-8452-518dc9a7cc80")
+	)
+	(wire
+		(pts
+			(xy 165.862 82.804) (xy 182.626 82.804)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bad4c37-6d1f-44ad-8a47-827c23811e2f")
+	)
+	(wire
+		(pts
+			(xy 165.862 62.484) (xy 182.626 62.484)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23dbd203-708e-4931-816d-4bb68a503e20")
+	)
+	(wire
+		(pts
+			(xy 165.862 67.564) (xy 182.626 67.564)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "263d0c4b-e703-40c8-8e0d-5266b5bce594")
+	)
+	(wire
+		(pts
+			(xy 165.862 57.404) (xy 182.626 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34a48c81-8b53-456c-808e-dcb5bc660f58")
+	)
+	(wire
+		(pts
+			(xy 99.06 125.73) (xy 100.33 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37047c19-3d4a-4141-bf5c-4eeb156969e6")
+	)
+	(wire
+		(pts
+			(xy 165.862 70.104) (xy 182.626 70.104)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3af82240-7c3f-408b-a6a0-ba885b23684d")
+	)
+	(wire
+		(pts
+			(xy 208.28 40.64) (xy 208.28 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ddaae1a-6849-42c3-ac58-614b2198087f")
+	)
+	(wire
+		(pts
+			(xy 165.862 122.174) (xy 182.626 122.174)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57967f5f-fac8-4c7a-a4d0-4f1cb1774ac9")
+	)
+	(wire
+		(pts
+			(xy 105.41 99.06) (xy 115.824 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a440fd1-87ee-40d5-8615-116cb808d7d4")
+	)
+	(wire
+		(pts
+			(xy 165.862 128.27) (xy 167.132 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6741735a-56cb-4104-aff1-9a5909ee3093")
+	)
+	(wire
+		(pts
+			(xy 99.06 123.19) (xy 102.87 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6785e04b-1fea-4957-b75c-6bc3d31ce46e")
+	)
+	(wire
+		(pts
+			(xy 165.862 54.864) (xy 182.626 54.864)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fc2ff9a-6018-45bf-96ba-41032ae2fec9")
+	)
+	(wire
+		(pts
+			(xy 165.862 114.554) (xy 182.626 114.554)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72dd00b1-dcda-4f7d-bac7-1b16361ece87")
+	)
+	(wire
+		(pts
+			(xy 165.862 117.094) (xy 182.626 117.094)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7718035b-c960-480d-bf84-0181ec24097b")
+	)
+	(wire
+		(pts
+			(xy 100.33 40.64) (xy 100.33 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7925f5b4-ecc6-476f-82c5-ed84e915c658")
+	)
+	(wire
+		(pts
+			(xy 213.36 40.64) (xy 213.36 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b63d92c-cec4-4b14-8080-2fe57669ae1b")
+	)
+	(wire
+		(pts
+			(xy 99.06 132.08) (xy 115.824 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f1d17d3-f647-447d-85ac-36677a6c8839")
+	)
+	(wire
+		(pts
+			(xy 165.862 119.634) (xy 182.626 119.634)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f71bfae-30e3-442f-859b-5dbc47ed46b3")
+	)
+	(wire
+		(pts
+			(xy 165.862 75.184) (xy 182.626 75.184)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8392c053-e2fc-4b6a-b7de-161751927553")
+	)
+	(wire
+		(pts
+			(xy 102.87 40.64) (xy 102.87 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95aee700-9230-4c3c-abf2-b98204c8ec99")
+	)
+	(wire
+		(pts
+			(xy 165.862 59.944) (xy 182.626 59.944)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97c4a24e-46bd-471a-8808-ac363474bb66")
+	)
+	(wire
+		(pts
+			(xy 167.132 128.27) (xy 167.132 127.254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "989862ed-2a86-47ba-8541-136268bf073a")
+	)
+	(wire
+		(pts
+			(xy 165.862 80.264) (xy 182.626 80.264)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b8b9593-25dc-42e9-a2ec-8bdb1e835854")
+	)
+	(wire
+		(pts
+			(xy 99.06 140.97) (xy 115.824 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a31c66f3-65de-4678-af2a-fcbe8554a0e8")
+	)
+	(wire
+		(pts
+			(xy 165.862 112.014) (xy 182.626 112.014)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa8838ac-3295-46ec-8498-09b34f64307d")
+	)
+	(wire
+		(pts
+			(xy 195.58 134.874) (xy 195.58 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0d12477-69bc-446f-9aca-0d9e97ee4069")
+	)
+	(wire
+		(pts
+			(xy 105.41 151.13) (xy 105.41 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba046d39-7184-44bc-a1b0-a6d9a92cd786")
+	)
+	(wire
+		(pts
+			(xy 102.87 101.6) (xy 102.87 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcd217eb-a341-4c76-9626-c38d4d433fc6")
+	)
+	(wire
+		(pts
+			(xy 215.9 40.64) (xy 215.9 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfe35b68-a76d-4644-979f-b8b030c89974")
+	)
+	(wire
+		(pts
+			(xy 105.41 40.64) (xy 105.41 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c86686f5-5fea-48b7-8e6b-88aeb58456fd")
+	)
+	(wire
+		(pts
+			(xy 165.862 77.724) (xy 182.626 77.724)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9ca0da4-7989-4bae-957c-57c22cabf210")
+	)
+	(wire
+		(pts
+			(xy 165.862 72.644) (xy 182.626 72.644)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce0d2ab4-ddd6-41c2-88dc-86995979a780")
+	)
+	(wire
+		(pts
+			(xy 167.132 127.254) (xy 182.626 127.254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2ab95ca-a53f-444f-bf43-ac645901d42b")
+	)
+	(wire
+		(pts
+			(xy 165.862 65.024) (xy 182.626 65.024)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8deb8b0-48e1-47dd-9c2f-95612ef81dde")
+	)
+	(wire
+		(pts
+			(xy 102.87 123.19) (xy 102.87 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e99176f3-22cd-44f9-88e7-da9879cffff4")
+	)
+	(wire
+		(pts
+			(xy 102.87 101.6) (xy 115.824 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef12d4fc-179d-4afd-9ccf-d319a5c0f290")
+	)
+	(wire
+		(pts
+			(xy 195.58 151.13) (xy 105.41 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4c336c2-a929-4a14-94ef-3054b97b9944")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 53.34 97.79 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "12a0b778-cc56-4d6b-b3d9-05fbe6390649")
+		(property "Reference" "H1"
+			(at 55.88 96.5199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 55.88 99.0599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 53.34 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 53.34 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLC" ""
+			(at 53.34 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 53.34 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 53.34 113.03 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "610fa87b-1f6c-4816-aa0a-967e53465ed0")
+		(property "Reference" "H3"
+			(at 55.88 111.7599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 55.88 114.2999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 53.34 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 53.34 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLC" ""
+			(at 53.34 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 53.34 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Smart_Speaker"
+				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 53.34 105.41 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "758ddf6a-23cd-419c-bfef-3a575d5259be")
+		(property "Reference" "H2"
+			(at 55.88 104.1399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 55.88 106.6799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 53.34 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 53.34 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLC" ""
+			(at 53.34 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 53.34 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Smart_Speaker"
+				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 53.34 121.92 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8685047-f354-4c55-9a74-2613895a59be")
+		(property "Reference" "H4"
+			(at 55.88 120.6499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 55.88 123.1899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 53.34 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 53.34 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLC" ""
+			(at 53.34 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 53.34 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Smart_Speaker"
+				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 68.326 121.412)
+		(size 30.734 25.654)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0e24f12d-18a8-4c65-81fd-434732cdcaca")
+		(property "Sheetname" "USB_TO_UART"
+			(at 68.326 120.7004 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB_TO_UART.kicad_sch"
+			(at 68.326 147.6506 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RX_DO" input
+			(at 99.06 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "10f2a88b-3f75-4a91-b9e5-fe6666a0f84c")
+		)
+		(pin "RTS" input
+			(at 99.06 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e1f8cc0b-f5a4-45e9-83ec-136f59add2d5")
+		)
+		(pin "DTR" input
+			(at 99.06 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "5515c8f2-95c5-477b-a62f-ff456fad879e")
+		)
+		(pin "TX_DO" input
+			(at 99.06 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a1338445-456d-46ed-9b92-5ba8d60eaa15")
+		)
+		(pin "VDD_3V3" input
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ef2144ac-ab89-44dd-ba6a-816e42a75a07")
+		)
+		(pin "VBUS" input
+			(at 99.06 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4bc016e9-6755-4b88-bb03-68d02ff93fbf")
+		)
+		(instances
+			(project "Smart_Speaker"
+				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 97.282 13.6425)
+		(size 121.878 26.9975)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "646d4e15-e448-47a6-82c8-c03fb8a1f69a")
+		(property "Sheetname" "POWER"
+			(at 96.5704 40.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 219.7446 40.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VBAT_AUDIO" output
+			(at 210.82 40.64 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "4a6ae4f2-f520-4f0f-b18c-1a93e4b3f9f6")
+		)
+		(pin "ADC_3V3" output
+			(at 208.28 40.64 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "45addead-769a-4ab5-b80c-6993fb3024e1")
+		)
+		(pin "CODEC_3V3" output
+			(at 213.36 40.64 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "c1a78971-fa85-4aa8-8841-0d408f132e43")
+		)
+		(pin "AU_GND" output
+			(at 215.9 40.64 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "4a8b2370-c536-4cfa-9b82-dace279c4585")
+		)
+		(pin "D_GND" output
+			(at 105.41 40.64 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "486d15f4-06e7-4699-adea-2b76681b5803")
+		)
+		(pin "VDD_3V3" output
+			(at 102.87 40.64 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "4491113e-2bb5-42da-babb-3deccc582cdf")
+		)
+		(pin "VBUS" output
+			(at 100.33 40.64 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "a194c6b6-0c24-4fc6-826e-ea84cfe17a13")
+		)
+		(pin "+BATT" output
+			(at 138.43 40.64 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "5db4a581-3752-4843-8b7d-1d121d95d836")
+		)
+		(instances
+			(project "Smart_Speaker"
+				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 182.626 104.394)
+		(size 35.56 30.48)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "acf63305-50a9-4ada-918c-6d0e2a279735")
+		(property "Sheetname" "MICRO_SD_CARD"
+			(at 182.626 103.6824 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MICRO_SD_CARD.kicad_sch"
+			(at 205.486 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IO13" input
+			(at 182.626 119.634 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "567dea5f-298c-45ee-8db5-97ef85b88e8d")
+		)
+		(pin "IO12" input
+			(at 182.626 117.094 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "42a16bcc-351f-414b-8439-f23a29cb1afb")
+		)
+		(pin "IO2" input
+			(at 182.626 112.014 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "86bd8b9e-39e2-46aa-82f3-d1edc6671f23")
+		)
+		(pin "IO14" input
+			(at 182.626 122.174 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "1ce50d72-c700-4738-8efc-8582ade88bbb")
+		)
+		(pin "IO15" input
+			(at 182.626 124.714 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "dfb43675-be64-404c-8524-09461eef6b71")
+		)
+		(pin "IO34" input
+			(at 182.626 127.254 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "7fa10190-4a65-4e37-a1df-9659d736fc12")
+		)
+		(pin "IO4" input
+			(at 182.626 114.554 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "800e26ae-6e3e-4ee5-b424-8f5260241f58")
+		)
+		(pin "D_GND" input
+			(at 195.58 134.874 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "69b7d501-9aa3-4964-8365-aaac19ba897a")
+		)
+		(pin "VDD_3V3" input
+			(at 198.12 134.874 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "4d412774-8602-4022-95c4-f1af5c5eee84")
+		)
+		(instances
+			(project "Smart_Speaker"
+				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 182.626 50.038)
+		(size 35.56 38.1)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c61529d9-9bda-4203-8b69-3c14e9dfa23d")
+		(property "Sheetname" "AUDIO"
+			(at 182.626 49.3264 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AUDIO.kicad_sch"
+			(at 182.626 88.4686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IO26" input
+			(at 182.626 72.644 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "0ab95729-b1c6-4924-874e-4bd394f60da8")
+		)
+		(pin "IO5" input
+			(at 182.626 57.404 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "53a6bdf5-2cf9-4f31-a272-7f654e747fbd")
+		)
+		(pin "IO35" input
+			(at 182.626 80.264 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "4804cbe2-9c92-4c5b-b358-e16af0c2eaf0")
+		)
+		(pin "IO25" input
+			(at 182.626 70.104 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "89894734-e77a-439b-9fae-63c2a91851ba")
+		)
+		(pin "IO23" input
+			(at 182.626 67.564 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "d9fc071e-b7b7-4f25-ab53-02d327512a32")
+		)
+		(pin "IO18" input
+			(at 182.626 59.944 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "02dfef9e-9490-4d11-9771-b5409837f843")
+		)
+		(pin "IO19" input
+			(at 182.626 62.484 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "96e06d91-de7f-448e-8fa8-2c4d4c2bd565")
+		)
+		(pin "IO33" input
+			(at 182.626 77.724 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "08aca3c3-7d31-4c03-8976-feeb14aed61e")
+		)
+		(pin "IO32" input
+			(at 182.626 75.184 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "3a754e42-f0b7-4f09-ba16-b5a95bc54a0c")
+		)
+		(pin "IO0" input
+			(at 182.626 54.864 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f2f2fda5-568b-45aa-94fa-5460865feeb4")
+		)
+		(pin "IO36" input
+			(at 182.626 82.804 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "74c8862e-d5e7-4055-b8f4-3b5b2926250a")
+		)
+		(pin "IO21" input
+			(at 182.626 65.024 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "b08b66bd-337b-4acc-b02a-f5f848a55a47")
+		)
+		(pin "AU_GND" output
+			(at 215.9 50.038 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0229f2a1-c75e-47a9-aa42-05e9f717fb78")
+		)
+		(pin "CODEC_3V3" input
+			(at 213.36 50.038 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1206928a-fedd-4878-a64f-1e1e3e142d1b")
+		)
+		(pin "VBAT_AUDIO" input
+			(at 210.82 50.038 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c2620fcb-b8f4-4245-8640-40fd330af071")
+		)
+		(pin "ADC_3V3" input
+			(at 208.28 50.038 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f80c3db7-f675-4763-a993-d87f19a91051")
+		)
+		(instances
+			(project "Smart_Speaker"
+				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115.824 48.514)
+		(size 50.038 95.758)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d90b9db1-0fa6-40f1-a962-6a43eb87d8bf")
+		(property "Sheetname" "MCU"
+			(at 115.824 47.8024 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 115.824 144.8566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IO33" input
+			(at 165.862 77.724 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b5353d39-22fb-4d36-a235-8911b5a932f4")
+		)
+		(pin "IO34" input
+			(at 165.862 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0fef91b5-ccdd-4153-a5fa-a8766952cec7")
+		)
+		(pin "IO35" input
+			(at 165.862 80.264 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e588750e-729a-485e-a95f-991c2fa3bb1d")
+		)
+		(pin "IO32" input
+			(at 165.862 75.184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "82197c36-41de-4a03-9d4c-00f7d72a43d7")
+		)
+		(pin "IO36" input
+			(at 165.862 82.804 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8e11989f-2a25-4d8a-8b5f-01d498694deb")
+		)
+		(pin "IO2" input
+			(at 165.862 112.014 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4eaeb7c9-06c9-47fe-a648-c3adb482ca7f")
+		)
+		(pin "IO15" input
+			(at 165.862 124.714 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "720025fd-4392-439e-bc59-c403ea9b82e2")
+		)
+		(pin "IO25" input
+			(at 165.862 70.104 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "93616966-f6fb-4c9b-b4b4-7fc38b25b215")
+		)
+		(pin "IO26" input
+			(at 165.862 72.644 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "bba9839a-861d-4253-b69a-2b11abe7a734")
+		)
+		(pin "IO13" input
+			(at 165.862 119.634 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c94c37d2-f8f8-4c08-ae87-c5335782781d")
+		)
+		(pin "IO12" input
+			(at 165.862 117.094 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "797684af-5642-4efe-9e36-12afb92583f4")
+		)
+		(pin "IO14" input
+			(at 165.862 122.174 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "81f582c1-4c67-4fff-b127-008f6f85305d")
+		)
+		(pin "IO5" input
+			(at 165.862 57.404 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "fb437db4-d0d9-48c7-80e6-4b26b6aefb47")
+		)
+		(pin "IO4" input
+			(at 165.862 114.554 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9df05db8-a041-4b72-b438-acf94103917a")
+		)
+		(pin "DTR" input
+			(at 115.824 140.97 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "ed95f615-5c1e-45b7-b76d-8c50a1cde0c1")
+		)
+		(pin "RTS" input
+			(at 115.824 138.43 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f531bf9e-d3f5-489a-9236-f0c3a21c8cfb")
+		)
+		(pin "RXD0" input
+			(at 115.824 132.08 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "a3a8057b-c29a-4175-8cad-f11835b9d696")
+		)
+		(pin "TXD0" input
+			(at 115.824 129.54 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "d52f7e53-3129-4d82-994a-2da120982d92")
+		)
+		(pin "IO0" input
+			(at 165.862 54.864 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e3e8be04-64b7-4854-a3bd-b36b0f0f8b20")
+		)
+		(pin "IO23" input
+			(at 165.862 67.564 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "080ea8c7-b237-47d4-8e79-0c18e6fa2731")
+		)
+		(pin "IO18" input
+			(at 165.862 59.944 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c5e0c834-dc9d-4120-9321-fdf5d6d167c9")
+		)
+		(pin "IO19" input
+			(at 165.862 62.484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "5ddc16d6-98a9-47af-8051-c8a7a1081a30")
+		)
+		(pin "IO21" input
+			(at 165.862 65.024 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6bbbfc47-040f-4464-9d21-4eb20f9c431b")
+		)
+		(pin "D_GND" input
+			(at 115.824 99.06 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f71cebc0-c584-44b7-aaee-b89ea00254b4")
+		)
+		(pin "VDD_3V3" input
+			(at 115.824 101.6 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "c82ed171-a25c-4418-867e-fbef5e58dc21")
+		)
+		(pin "+BATT" input
+			(at 138.43 48.514 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "35b4902b-878c-441b-9ec1-b197829f16e5")
+		)
+		(instances
+			(project "Smart_Speaker"
+				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

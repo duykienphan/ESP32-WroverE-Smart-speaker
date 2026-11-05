@@ -1,0 +1,202 @@
+(footprint "418121160801"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "<b>WS-DISV</b><br> Small Compact SMT Flat Actuator with Top Tape 2.54 mm ,1 poles")
+	(property "Reference" "REF**"
+		(at 5.675 -2.635 0)
+		(layer "F.SilkS")
+		(uuid "e096084a-960a-48e8-85aa-da4c0b9b24f0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "418121160801"
+		(at 10.12 -0.635 0)
+		(layer "F.Fab")
+		(uuid "cdea4dd2-4d80-4a25-8e1d-9ac396f91b92")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b772a325-5f6f-4a1c-9d08-ca8b937fb4ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "77bd981d-294b-44a7-ac88-b008d0eed2f7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a61f826d-95ec-4766-a978-7dd96c0883a9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.84 -3.2)
+		(end -1.84 3.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "56e9b3a8-98f9-414f-99f7-342e2c10a31b")
+	)
+	(fp_line
+		(start -1.84 3.2)
+		(end -0.85 3.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8b14e30e-3fd6-43d1-b704-93391ac71a74")
+	)
+	(fp_line
+		(start -0.8 -3.2)
+		(end -1.84 -3.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "60c4fc24-9158-4349-a52d-c419ddec1fba")
+	)
+	(fp_line
+		(start 0.9 -3.2)
+		(end 1.84 -3.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f097f2df-b43c-4d18-b369-130ed4c05473")
+	)
+	(fp_line
+		(start 1.84 -3.2)
+		(end 1.84 3.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0df378c5-7e41-4730-a00b-dba797e59123")
+	)
+	(fp_line
+		(start 1.84 3.2)
+		(end 0.85 3.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7feb3503-fa5f-409b-9c73-0892ed20588d")
+	)
+	(fp_circle
+		(center -0.5 2.7)
+		(end -0.4 2.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "5b859666-16e2-4cfa-8c14-6084ea3ba06b")
+	)
+	(fp_line
+		(start -1.74 -3.1)
+		(end 1.74 -3.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a4216541-a0f1-4b5e-8f91-3a08117fc9c2")
+	)
+	(fp_line
+		(start -1.74 3.1)
+		(end -1.74 -3.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "72ca11ed-ed08-4ebe-8706-2ad8e1a4a51d")
+	)
+	(fp_line
+		(start 1.74 -3.1)
+		(end 1.74 3.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0d2164be-f56e-4479-b2b8-d3fb5bc3bedf")
+	)
+	(fp_line
+		(start 1.74 3.1)
+		(end -1.74 3.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d62b0eb8-9358-44ee-a8a3-bbe047d0004e")
+	)
+	(pad "1" smd rect
+		(at 0 4.4)
+		(size 1.1 2.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "f248e31e-9d70-4b8b-812d-9863086bc08a")
+	)
+	(pad "2" smd rect
+		(at 0 -4.4)
+		(size 1.1 2.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "d99e96bc-d5ee-46eb-aa7c-9e54583e3683")
+	)
+	(model "${KIPRJMOD}/lib/3D/418121160801.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

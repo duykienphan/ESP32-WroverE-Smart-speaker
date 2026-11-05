@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Smart_speaker")(type "KiCad")(uri "${KIPRJMOD}/lib/symbol/Smart_speaker.kicad_sym")(options "")(descr ""))
+  (lib (name "CP2102-GMR")(type "KiCad")(uri "C:/Work/JOB_14_11/lib_pool/LIB_CP2102-GMR/CP2102-GMR/KiCad/CP2102-GMR.kicad_sym")(options "")(descr ""))
+  (lib (name "ESP32-WROVER-E-N8R8")(type "KiCad")(uri "C:/Work/JOB_14_11/lib_pool/LIB_ESP32-WROVER-E-N8R8/ESP32-WROVER-E-N8R8/KiCad/ESP32-WROVER-E-N8R8.kicad_sym")(options "")(descr ""))
+)

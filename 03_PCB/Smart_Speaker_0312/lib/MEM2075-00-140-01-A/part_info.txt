@@ -1,0 +1,9 @@
+Manufacturer=GCT (GLOBAL CONNECTOR TECHNOLOGY)
+PartNumber=MEM2075-00-140-01-A
+PartCategory=Connector
+PackageCategory=Other
+PinCount=13
+Version=1.1
+Released=2019-03-02 00:08:42
+Downloaded=2024-12-03 14:53:40
+3D=Y
