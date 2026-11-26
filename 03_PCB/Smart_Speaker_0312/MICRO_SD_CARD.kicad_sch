@@ -2672,7 +2672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "05c23c76-8e90-4d9f-b2db-c6a45533881b")
-		(property "Reference" "R96"
+		(property "Reference" "R95"
 			(at 77.724 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2756,7 +2756,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R96")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -2773,7 +2773,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "139bb66d-15fd-440a-a269-88179c52caec")
-		(property "Reference" "D14"
+		(property "Reference" "D13"
 			(at 114.808 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2859,7 +2859,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "D14")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -2877,7 +2877,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "19568dfa-53b9-4762-920f-0a68caa921d1")
-		(property "Reference" "R112"
+		(property "Reference" "R111"
 			(at 184.404 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2961,7 +2961,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R112")
+					(reference "R111")
 					(unit 1)
 				)
 			)
@@ -2978,7 +2978,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25c7a085-0aae-4570-9d00-9f96f7ca5c4b")
-		(property "Reference" "Q7"
+		(property "Reference" "Q8"
 			(at 204.47 130.302 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3065,7 +3065,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "Q7")
+					(reference "Q8")
 					(unit 1)
 				)
 			)
@@ -3082,7 +3082,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a1bc4f4-3609-414e-a30d-208efb1ab6f3")
-		(property "Reference" "D17"
+		(property "Reference" "D16"
 			(at 143.002 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3168,7 +3168,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "D17")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -3185,7 +3185,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "308d11da-cc3f-4cb9-952f-8c8adb22665f")
-		(property "Reference" "R104"
+		(property "Reference" "R103"
 			(at 99.568 85.344 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3269,7 +3269,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R104")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -3287,7 +3287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3681af79-5276-477d-b294-95ab611c3cd0")
-		(property "Reference" "R109"
+		(property "Reference" "R108"
 			(at 147.574 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3371,7 +3371,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R109")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -3388,7 +3388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38a89f9b-ccdb-42c2-9c89-57f5fed23c4a")
-		(property "Reference" "R102"
+		(property "Reference" "R101"
 			(at 99.568 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3472,7 +3472,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R102")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -3489,7 +3489,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "501a2f1e-e043-46e8-b856-1db3247e6248")
-		(property "Reference" "R98"
+		(property "Reference" "R97"
 			(at 99.568 62.484 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3573,7 +3573,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R98")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -3590,7 +3590,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5310b05b-22fa-4d9b-8a08-b7bc5c0a0d7c")
-		(property "Reference" "C54"
+		(property "Reference" "C51"
 			(at 106.172 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3676,7 +3676,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "C54")
+					(reference "C51")
 					(unit 1)
 				)
 			)
@@ -3693,7 +3693,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a050739-9308-427c-ae77-e77803abd6b5")
-		(property "Reference" "R101"
+		(property "Reference" "R100"
 			(at 99.568 72.644 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3777,7 +3777,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R101")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -3794,7 +3794,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c236c26-1de2-40eb-8f0c-4c2e5f57124a")
-		(property "Reference" "R99"
+		(property "Reference" "R98"
 			(at 99.568 65.024 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3878,7 +3878,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R99")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -3896,7 +3896,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74f0c700-37eb-43e2-b67c-56660e4277d5")
-		(property "Reference" "C55"
+		(property "Reference" "C52"
 			(at 114.808 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3982,7 +3982,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "C55")
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -3999,7 +3999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "763997c2-5ebc-464d-80b4-0c2bb9b02bb0")
-		(property "Reference" "R95"
+		(property "Reference" "R94"
 			(at 69.088 143.764 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4083,7 +4083,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R95")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -4100,7 +4100,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79b14c2b-162d-4fc4-be27-19de672da705")
-		(property "Reference" "D16"
+		(property "Reference" "D15"
 			(at 133.858 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4186,7 +4186,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "D16")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -4204,7 +4204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a10e68c-e5d2-4300-9ce1-17bdb67c575d")
-		(property "Reference" "R110"
+		(property "Reference" "R109"
 			(at 156.972 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4288,7 +4288,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R110")
+					(reference "R109")
 					(unit 1)
 				)
 			)
@@ -4306,7 +4306,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8af80120-10b1-4b09-b74b-be9e2cbc560d")
-		(property "Reference" "R111"
+		(property "Reference" "R110"
 			(at 175.514 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4390,7 +4390,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R111")
+					(reference "R110")
 					(unit 1)
 				)
 			)
@@ -4407,7 +4407,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9455ef51-2097-4306-9e0f-edd315103658")
-		(property "Reference" "R100"
+		(property "Reference" "R99"
 			(at 99.568 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4491,7 +4491,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R100")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -4508,7 +4508,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9538cfbd-bf91-468d-beaa-dc638e842b20")
-		(property "Reference" "R97"
+		(property "Reference" "R96"
 			(at 86.868 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4592,7 +4592,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R97")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -4610,7 +4610,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9aa5f052-1c46-47e6-908a-c58125480636")
-		(property "Reference" "R105"
+		(property "Reference" "R104"
 			(at 110.744 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4694,7 +4694,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R105")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -4711,7 +4711,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bd68e25-d46f-45be-bd86-29f3c8e68ac9")
-		(property "Reference" "D18"
+		(property "Reference" "D17"
 			(at 151.384 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4797,7 +4797,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "D18")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -4950,7 +4950,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b111b315-282d-4a23-9f0b-3803034ab363")
-		(property "Reference" "R108"
+		(property "Reference" "R107"
 			(at 138.684 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5034,7 +5034,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R108")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -5051,7 +5051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8fb43c9-0bfe-485c-8acd-da2a40510f8c")
-		(property "Reference" "D19"
+		(property "Reference" "D18"
 			(at 161.798 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5137,7 +5137,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "D19")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -5155,7 +5155,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5d74c11-d391-408d-8926-13270c958fa4")
-		(property "Reference" "R107"
+		(property "Reference" "R106"
 			(at 129.794 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5239,7 +5239,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R107")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -5257,7 +5257,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "efe0c5a1-9014-4f68-a35d-95a5878df318")
-		(property "Reference" "R106"
+		(property "Reference" "R105"
 			(at 119.634 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5341,7 +5341,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R106")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -5358,7 +5358,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f40272d0-2eab-44b4-9776-b26893485bbd")
-		(property "Reference" "D15"
+		(property "Reference" "D14"
 			(at 123.698 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5444,7 +5444,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "D15")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -5461,7 +5461,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f965a708-7ac5-407c-82a4-ccaaaaa97d6d")
-		(property "Reference" "Q6"
+		(property "Reference" "Q7"
 			(at 96.266 137.668 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5548,7 +5548,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "Q6")
+					(reference "Q7")
 					(unit 1)
 				)
 			)
@@ -5565,7 +5565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fcb17ae5-b478-48d4-aa71-08ef52ae16e2")
-		(property "Reference" "R103"
+		(property "Reference" "R102"
 			(at 99.568 80.264 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5649,7 +5649,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/acf63305-50a9-4ada-918c-6d0e2a279735"
-					(reference "R103")
+					(reference "R102")
 					(unit 1)
 				)
 			)

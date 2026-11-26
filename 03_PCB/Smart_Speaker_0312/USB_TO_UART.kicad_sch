@@ -5,346 +5,6 @@
 	(uuid "5a810ec4-a33f-4f66-8c4e-6ca989b1802c")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:USB_A"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -5.08 11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "USB_A"
-				(at -5.08 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 3.81 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 3.81 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "USB Type A connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector USB"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "USB*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "USB_A_0_1"
-				(rectangle
-					(start -5.08 -7.62)
-					(end 5.08 7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center -3.81 2.159)
-					(radius 0.635)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 2.159) (xy -2.54 2.159) (xy -1.27 3.429) (xy -0.635 3.429)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.159) (xy -1.905 2.159) (xy -1.27 0.889) (xy 0 0.889)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.524 4.826)
-					(end -4.318 5.334)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 4.572)
-					(end -4.572 5.842)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -0.635 3.429)
-					(radius 0.381)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -0.127 -7.62)
-					(end 0.127 -6.858)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 0.254 1.27)
-					(end -0.508 0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 2.794) (xy 0.635 1.524) (xy 1.905 2.159) (xy 0.635 2.794)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 5.08 4.953)
-					(end 4.318 5.207)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 5.08 -0.127)
-					(end 4.318 0.127)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 5.08 -2.667)
-					(end 4.318 -2.413)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "USB_A_1_1"
-				(polyline
-					(pts
-						(xy -1.905 2.159) (xy 0.635 2.159)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 7.62 5.08 180)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "D-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -10.16 90)
-					(length 2.54)
-					(name "Shield"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -484,172 +144,6 @@
 					(at 0 -2.54 90)
 					(length 2.032)
 					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:D_TVS_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_TVS_Small"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS thyrector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_TVS_Small_0_1"
-				(polyline
-					(pts
-						(xy -1.27 1.016) (xy -1.27 -1.016) (xy 1.27 1.016) (xy 1.27 -1.016) (xy -1.27 1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.016) (xy 0 1.016) (xy 0 -1.016) (xy -0.508 -1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_TVS_Small_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.27)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.27)
-					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1535,40 +1029,10 @@
 		(uuid "2056193b-4b43-40f1-a6ad-b1bb16c26ed8")
 	)
 	(junction
-		(at 90.17 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c96ec05-565f-4a10-94c1-d85cb24541cc")
-	)
-	(junction
-		(at 93.98 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5517f892-03d7-4f56-aa3e-ebf477c1578f")
-	)
-	(junction
-		(at 86.36 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "62ea8f76-a3db-491d-852d-e81f179d1414")
-	)
-	(junction
-		(at 90.17 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7385d130-d679-49d2-b647-de133dae7d58")
-	)
-	(junction
 		(at 158.75 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79438d5d-a6e6-444e-8e0c-3a5244d2aadf")
-	)
-	(junction
-		(at 68.58 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "89cbfe15-0314-449b-b3ba-c25d202da527")
 	)
 	(junction
 		(at 170.18 118.11)
@@ -1581,12 +1045,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a79c1215-8fa6-4adf-a910-cd41f2cac5ba")
-	)
-	(junction
-		(at 86.36 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "da636a87-9cb9-4320-a0dc-3cbdefce001e")
 	)
 	(no_connect
 		(at 189.23 107.95)
@@ -1661,16 +1119,6 @@
 			(type default)
 		)
 		(uuid "00ec9c76-80e7-4b3a-858e-7e47ef7791c2")
-	)
-	(wire
-		(pts
-			(xy 102.87 85.09) (xy 102.87 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07dd4942-8bdb-4bea-9e2b-1811804c2deb")
 	)
 	(wire
 		(pts
@@ -1754,16 +1202,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 100.33) (xy 68.58 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3356c33c-3a18-4b04-a761-d94f5d962d86")
-	)
-	(wire
-		(pts
 			(xy 181.61 113.03) (xy 187.96 113.03)
 		)
 		(stroke
@@ -1804,16 +1242,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 87.63) (xy 110.49 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42236057-e38d-4faa-8c29-1f0cac7e7c57")
-	)
-	(wire
-		(pts
 			(xy 198.12 53.34) (xy 212.09 53.34)
 		)
 		(stroke
@@ -1844,26 +1272,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 92.71) (xy 80.01 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50aeb4ad-38c1-44ff-ac8d-b79665edb487")
-	)
-	(wire
-		(pts
-			(xy 80.01 92.71) (xy 80.01 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5185569d-fe35-4e5b-8024-6c7a7665d468")
-	)
-	(wire
-		(pts
 			(xy 184.15 62.23) (xy 184.15 66.04)
 		)
 		(stroke
@@ -1881,26 +1289,6 @@
 			(type default)
 		)
 		(uuid "5fb80e0b-b352-4212-a02e-ac094ce70329")
-	)
-	(wire
-		(pts
-			(xy 90.17 100.33) (xy 93.98 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61515d29-5d63-449b-bdd0-daaab7bbf123")
-	)
-	(wire
-		(pts
-			(xy 93.98 90.17) (xy 93.98 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6401ddfb-a4f8-4359-9817-0c5944dac997")
 	)
 	(wire
 		(pts
@@ -1934,16 +1322,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 100.33) (xy 86.36 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d1d96b7-8f3d-4db2-bb44-7ea801db9233")
-	)
-	(wire
-		(pts
 			(xy 181.61 57.15) (xy 193.04 57.15)
 		)
 		(stroke
@@ -1974,16 +1352,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 96.52) (xy 86.36 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e884944-d710-42f9-9661-9e603c3a9d59")
-	)
-	(wire
-		(pts
 			(xy 161.29 66.04) (xy 168.91 66.04)
 		)
 		(stroke
@@ -2004,16 +1372,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 96.52) (xy 90.17 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "838abd8a-43f3-4ef3-b1c8-3d7dcf566c25")
-	)
-	(wire
-		(pts
 			(xy 173.99 59.69) (xy 173.99 66.04)
 		)
 		(stroke
@@ -2024,16 +1382,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 85.09) (xy 96.52 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9734487c-c343-476b-9403-63bbd50a0d51")
-	)
-	(wire
-		(pts
 			(xy 173.99 59.69) (xy 212.09 59.69)
 		)
 		(stroke
@@ -2041,16 +1389,6 @@
 			(type default)
 		)
 		(uuid "974edbcc-ee4d-4eb1-93df-add310d89921")
-	)
-	(wire
-		(pts
-			(xy 93.98 90.17) (xy 110.49 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a54176a-1472-45f8-a5ad-fe1736d06004")
 	)
 	(wire
 		(pts
@@ -2144,76 +1482,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 85.09) (xy 86.36 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6ac9f72-42bc-4cc2-a638-e999e6868931")
-	)
-	(wire
-		(pts
-			(xy 102.87 81.28) (xy 104.14 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce26de4e-c2a1-460e-83e5-51a77bfec56c")
-	)
-	(wire
-		(pts
-			(xy 93.98 96.52) (xy 93.98 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dba238e3-cb78-4133-b2f2-1a2d42aa1567")
-	)
-	(wire
-		(pts
-			(xy 86.36 85.09) (xy 86.36 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2e8019a-4f4d-4a0d-82ac-199f228c19ec")
-	)
-	(wire
-		(pts
-			(xy 86.36 100.33) (xy 90.17 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5e1eb31-460b-48ea-a4e8-a3d0cef6bc48")
-	)
-	(wire
-		(pts
-			(xy 86.36 85.09) (xy 91.44 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8852fec-706f-43dd-8a8b-f392fbabff24")
-	)
-	(wire
-		(pts
-			(xy 90.17 87.63) (xy 90.17 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efb37a0c-11da-4add-8f32-fea61a7995f4")
-	)
-	(wire
-		(pts
 			(xy 181.61 66.04) (xy 181.61 57.15)
 		)
 		(stroke
@@ -2224,16 +1492,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 90.17) (xy 93.98 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f40ea06f-fc85-4a7c-9986-d7fd3d6d53b5")
-	)
-	(wire
-		(pts
 			(xy 170.18 118.11) (xy 170.18 121.92)
 		)
 		(stroke
@@ -2241,16 +1499,6 @@
 			(type default)
 		)
 		(uuid "f8bbc22d-40be-460f-9b2e-a2a143351963")
-	)
-	(wire
-		(pts
-			(xy 66.04 100.33) (xy 68.58 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9681446-998e-4933-a19b-2ee9662a66c3")
 	)
 	(wire
 		(pts
@@ -2291,36 +1539,6 @@
 			(justify left bottom)
 		)
 		(uuid "32a1048c-6d71-49a9-8511-22827368e7ce")
-	)
-	(label "VBUS_1"
-		(at 78.74 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "367734bd-2323-4c7d-977a-dda86aad5925")
-	)
-	(label "USB_DP"
-		(at 110.49 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "63e83f36-6dc6-4af5-b443-e360509b3d4e")
-	)
-	(label "USB_DN"
-		(at 110.49 87.63 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "969d79e3-cc08-48a0-8978-36be002282a9")
 	)
 	(label "VBUS_1"
 		(at 146.05 118.11 0)
@@ -2385,17 +1603,6 @@
 		)
 		(uuid "0fb5907c-773d-49a8-b702-7a0030c2e1c1")
 	)
-	(hierarchical_label "VBUS"
-		(shape input)
-		(at 104.14 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5e79df38-6764-4800-9ea7-caf445fef0e4")
-	)
 	(hierarchical_label "VDD_3V3"
 		(shape input)
 		(at 209.55 115.57 0)
@@ -2451,7 +1658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1583be69-e2c4-42f1-9bef-09b3e2dde657")
-		(property "Reference" "R27"
+		(property "Reference" "R29"
 			(at 190.754 56.134 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2535,7 +1742,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "R27")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -2552,7 +1759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17503605-ef9f-4169-bcda-b096156ad4a9")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR013"
 			(at 170.18 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -2612,7 +1819,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "#PWR038")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -2629,7 +1836,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42be739e-3e49-441c-90e8-68e5d95dccf6")
-		(property "Reference" "R22"
+		(property "Reference" "R24"
 			(at 156.464 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2713,107 +1920,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:USB_A")
-		(at 68.58 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "43266ae9-9b00-493b-8e33-09449d46ee65")
-		(property "Reference" "J1"
-			(at 68.58 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_A"
-			(at 68.58 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_Micro-B_Molex-105017-0001"
-			(at 72.39 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB Type A connector"
-			(at 68.58 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC" "C10418"
-			(at 68.58 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "846d201b-4511-49d6-876f-8dc5b4b11ac1")
-		)
-		(pin "5"
-			(uuid "eb5b7ff6-0141-4a03-a375-05083591ecd5")
-		)
-		(pin "1"
-			(uuid "485e0269-bd41-401b-b299-8868e1042201")
-		)
-		(pin "2"
-			(uuid "dff2b40a-2601-457b-95b4-dd11baa66ebf")
-		)
-		(pin "4"
-			(uuid "a823f6c4-4faa-432b-ab95-d12c9307d60d")
-		)
-		(instances
-			(project "Smart_Speaker"
-				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "J1")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -2830,7 +1937,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55f09718-6b98-4e38-96e0-8aaef6541633")
-		(property "Reference" "R20"
+		(property "Reference" "R22"
 			(at 130.302 85.598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2914,211 +2021,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS_Small")
-		(at 90.17 93.98 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "58ce5929-2b99-402a-8eaf-f361db7fcf88")
-		(property "Reference" "D7"
-			(at 87.376 96.52 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LESD5D5.0CT1G"
-			(at 96.266 94.234 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "SmartSpeaker:TVS_LESD5D5.0CT1G"
-			(at 90.17 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
-			(at 90.17 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC" "C20416613"
-			(at 90.17 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "digikey" ""
-			(at 90.17 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fff1bfeb-2e14-4aa5-9bb5-4de470b027fe")
-		)
-		(pin "1"
-			(uuid "d0d14260-301b-492b-bd12-59dfe501f059")
-		)
-		(instances
-			(project "Smart_Speaker"
-				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "D7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 93.98 85.09 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5bc6059f-7c6d-4bdf-adeb-09b12d3883be")
-		(property "Reference" "R19"
-			(at 89.662 83.82 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 97.536 83.566 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 93.98 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 93.98 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC" "C163836"
-			(at 93.98 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "digikey" ""
-			(at 93.98 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c18ebb2e-9947-4300-946c-8f79453beb8e")
-		)
-		(pin "1"
-			(uuid "4fc90b58-118b-4aa5-8011-ebac9a52ce1e")
-		)
-		(instances
-			(project "Smart_Speaker"
-				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "R19")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -3135,7 +2038,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5dcb696b-7713-4433-90ac-234fb37c0590")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR012"
 			(at 161.29 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3195,7 +2098,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "#PWR037")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -3212,7 +2115,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63df9153-3c79-4ef1-ad1c-fe6d5549950e")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR011"
 			(at 153.67 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3272,7 +2175,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "#PWR036")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -3289,7 +2192,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ebfa980-17a7-4063-8123-528eab16404a")
-		(property "Reference" "R25"
+		(property "Reference" "R27"
 			(at 185.674 117.094 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3373,110 +2276,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS_Small")
-		(at 93.98 93.98 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b084ef9-037b-4c85-8e01-60e588c988c1")
-		(property "Reference" "D8"
-			(at 91.186 96.52 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LESD5D5.0CT1G"
-			(at 96.266 96.012 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "SmartSpeaker:TVS_LESD5D5.0CT1G"
-			(at 93.98 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
-			(at 93.98 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC" "C20416613"
-			(at 93.98 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "digikey" ""
-			(at 93.98 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "334072b6-6044-4603-bbb7-f58c37352cd4")
-		)
-		(pin "1"
-			(uuid "d2b1f0f3-beee-4850-b325-144edd984119")
-		)
-		(instances
-			(project "Smart_Speaker"
-				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "D8")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -3494,7 +2294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fa027ec-9d66-4264-b2d3-ae86c059f846")
-		(property "Reference" "C14"
+		(property "Reference" "C11"
 			(at 175.768 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3580,84 +2380,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 68.58 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a7c176a6-73c4-4e0b-ad36-45ba81135b80")
-		(property "Reference" "#PWR032"
-			(at 68.58 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 68.58 106.426 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "57af77d1-a09e-4ce7-9756-0fa0a34f9262")
-		)
-		(instances
-			(project "Smart_Speaker"
-				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "#PWR032")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -3675,7 +2398,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b55b1dd6-309d-4258-990f-77cb319759e8")
-		(property "Reference" "U4"
+		(property "Reference" "U5"
 			(at 203.2 73.6914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3840,7 +2563,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "U4")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -3857,7 +2580,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba7c1ea2-111e-47ca-b70a-e198c725c282")
-		(property "Reference" "R23"
+		(property "Reference" "R25"
 			(at 166.37 122.936 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3941,7 +2664,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "R23")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -3958,7 +2681,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbec1714-9db6-46e8-98be-e0f785b85936")
-		(property "Reference" "R26"
+		(property "Reference" "R28"
 			(at 190.754 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4042,7 +2765,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "R26")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -4059,7 +2782,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bce0dbe2-4ed6-4390-91cd-9786ed19b989")
-		(property "Reference" "R24"
+		(property "Reference" "R26"
 			(at 185.674 112.014 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4143,7 +2866,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "R24")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -4160,7 +2883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce719daf-f98b-4c31-a08c-a5b697552a31")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR014"
 			(at 203.2 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4220,110 +2943,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "#PWR039")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS_Small")
-		(at 86.36 93.98 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fc4fcdb5-356f-4f46-a435-dc5b77816371")
-		(property "Reference" "D6"
-			(at 83.566 96.52 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LESD5D5.0CT1G"
-			(at 96.266 92.456 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "SmartSpeaker:TVS_LESD5D5.0CT1G"
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC" "C20416613"
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "digikey" ""
-			(at 86.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9e842a03-d454-4bf1-ba61-b0e21b11c85f")
-		)
-		(pin "1"
-			(uuid "7fda4f1a-8121-41c7-9bef-9f23f4b25ef5")
-		)
-		(instances
-			(project "Smart_Speaker"
-				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "D6")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -4340,7 +2960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd1bc4ae-65ac-45cf-90fc-1cf8c27b35cd")
-		(property "Reference" "R21"
+		(property "Reference" "R23"
 			(at 156.464 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4424,7 +3044,7 @@
 		(instances
 			(project "Smart_Speaker"
 				(path "/00ec1044-41ca-48a0-8673-9e5e6310a293/0e24f12d-18a8-4c65-81fd-434732cdcaca"
-					(reference "R21")
+					(reference "R23")
 					(unit 1)
 				)
 			)
