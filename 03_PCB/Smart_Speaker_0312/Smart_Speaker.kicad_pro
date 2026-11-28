@@ -491,6 +491,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -637,8 +638,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "usb",
@@ -911,7 +912,7 @@
         "uuid": "00ec1044-41ca-48a0-8673-9e5e6310a293"
       }
     ],
-    "used_designators": "Q1-8,SW1-6,J1-6,J15-17,C1-55,C58,D1-19,D21-23,U1-11,#PWR1-17,#PWR23,#PWR40-45,FB1-5,LS1,R1-113,BT1,H1-4,MK1,#FLG1-2,#FLG4-5",
+    "used_designators": "#FLG1-2,#FLG4-5,#PWR1-17,#PWR23,#PWR40-45,BT1,C1-55,C58,D1-19,D21-23,FB1-5,H1-4,J1-6,J15-17,LS1,MK1,Q1-8,R1-113,SW1-6,U1-11",
     "variants": []
   },
   "sheets": [
