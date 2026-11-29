@@ -1,17 +1,17 @@
-# Windows
+# ===== OS =====
 Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 *.lnk
-# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
 ._*
-# Linux
-*~
 .directory
+*~
 
-# Editors / IDE
+# ===== Editors / IDE =====
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
@@ -23,49 +23,48 @@ $RECYCLE.BIN/
 *.swo
 *.code-workspace
 .history/
+*.user
 
+# ===== KiCad =====
 # Backup & autosave
 *-backups/
 *.bak
 *.bck
-*.kicad_pcb-bak
-*.kicad_sch-bak
 *-bak
-*~
 _autosave-*
 \#auto_saved_files\#
+# Lock files (KiCad, LibreOffice)
 *.lck
-~*.lck
-
-# Cache
+~$*
+*.~lock.*#
+# Local cache / per-user view state
 fp-info-cache
 *.kicad_prl
 *-cache.lib
 *.cache
-
-# DRC/ERC
-*-drc.rpt
-*-erc.rpt
+# Reports, netlist
 *.rpt
-
-# Netlist
 *.net
-
-# Output sản xuất (Gerber, drill, BOM, CPL...) - tạo lại được từ KiCad.
-
-# Archive project
+# Fabrication output (regenerate from KiCad / Fabrication Toolkit)
+production/
+gerber/
+gerbers/
 **/Smart_Speaker_*.zip
 
-# IDF
+# ===== ESP-IDF =====
+# sdkconfig is tracked on purpose: it holds the board configuration.
 build/
 build_*/
 sdkconfig.old
 managed_components/
 dependencies.lock.bak
-.cache/
+.espressif/
 compile_commands.json
+.cache/
+.clangd/
+.ccls-cache/
 
-# Secrets
+# ===== Secrets =====
 .env
 .env.*
 !.env.example
@@ -79,23 +78,20 @@ wifi_config.h
 *.crt
 !**/certs/*.example.*
 
-# Python
+# ===== Python =====
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 env/
 *.egg-info/
+dist/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Audio test, log
+# ===== Logs / temp =====
 *.log
 logs/
 tmp/
 temp/
 *.tmp
-
-# lck files
-~$*
-*.~lock.*#
