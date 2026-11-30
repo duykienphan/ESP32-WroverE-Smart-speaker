@@ -3,10 +3,11 @@
     {
       "name": "ESP-IDF",
       "compilerPath": "/home/kienphan/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc",
-      "compileCommands": "${config:idf.buildPath}/compile_commands.json",
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json",
       "intelliSenseMode": "gcc-x86",
       "includePath": [
-        "${workspaceFolder}/**"
+        "${workspaceFolder}/**",
+        "${config:idf.currentSetup}/components/**"
       ],
       "browse": {
         "path": [
