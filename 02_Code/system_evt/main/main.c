@@ -1,5 +1,7 @@
 #include "driver/gpio.h"
 #include "esp_log.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
 
 #include "board.h"
 #include "tests/tests.h"
@@ -127,5 +129,10 @@ void app_main(void)
         case STATE_DONE:
             break;
         }
+    }
+
+    while (1) {
+        ESP_LOGI(TAG, "EVT done!");
+        vTaskDelay(pdMS_TO_TICKS(1000));
     }
 }
