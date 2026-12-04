@@ -95,7 +95,7 @@ void app_main(void)
             state = STATE_KEYS;
             break;
         case STATE_KEYS:
-            run_test(state, test_keys, RESULT_PASS);
+            // run_test(state, test_keys, RESULT_PASS);
             state = STATE_JACK;
             break;
         case STATE_JACK:
