@@ -5,6 +5,8 @@
 #include "esp_check.h"
 #include "esp_codec_dev.h"
 #include "esp_codec_dev_defaults.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
 
 #include "audio_bus.h"
 #include "board.h"
@@ -12,7 +14,9 @@
 
 #define TONE_HZ             1000
 #define TONE_SECONDS        1       /* per volume step */
-#define TONE_AMPLITUDE      8000
+#define TONE_AMPLITUDE      8000    /* -12 dBFS */
+#define MAX_SECONDS         2       /* full-scale burst; longer can overheat a small speaker */
+#define MAX_WARN_SECONDS    3
 #define RECORD_SECONDS      2
 #define SETTLE_BLOCKS       20      /* skipped while the ADC output settles */
 #define MIC_GAIN_DB         24.0f
@@ -97,23 +101,34 @@ static esp_err_t open_device(audio_dev_t *audio, uint8_t addr, esp_codec_dev_typ
     return esp_codec_dev_open(audio->dev, &format);
 }
 
-static esp_err_t play_tone(esp_codec_dev_handle_t dev)
+static esp_err_t write_tone(esp_codec_dev_handle_t dev, int amplitude, int seconds)
 {
     for (int i = 0; i < BLOCK_FRAMES; i++) {
-        int16_t sample = TONE_AMPLITUDE * sinf(2.0f * (float)M_PI * TONE_HZ * i / AUDIO_SAMPLE_RATE);
+        int16_t sample = amplitude * sinf(2.0f * (float)M_PI * TONE_HZ * i / AUDIO_SAMPLE_RATE);
         s_block[i][0] = sample;
         s_block[i][1] = sample;
     }
 
+    for (int i = 0; i < seconds * 100; i++) {
+        ESP_RETURN_ON_ERROR(esp_codec_dev_write(dev, s_block, sizeof(s_block)), TAG, "Write failed");
+    }
+    return ESP_OK;
+}
+
+static esp_err_t play_tone(esp_codec_dev_handle_t dev)
+{
     for (size_t step = 0; step < sizeof(s_volumes) / sizeof(s_volumes[0]); step++) {
         ESP_RETURN_ON_ERROR(esp_codec_dev_set_out_vol(dev, s_volumes[step]), TAG, "Volume setup failed");
         ESP_LOGI(TAG, "Volume %d (%d dB)", s_volumes[step], s_volumes[step] / 2 - 50);
-
-        for (int i = 0; i < TONE_SECONDS * 100; i++) {
-            ESP_RETURN_ON_ERROR(esp_codec_dev_write(dev, s_block, sizeof(s_block)), TAG, "Write failed");
-        }
+        ESP_RETURN_ON_ERROR(write_tone(dev, TONE_AMPLITUDE, TONE_SECONDS), TAG, "Tone");
     }
-    return ESP_OK;
+
+    /* Full scale at 0 dB volume: the largest clean output, for scope measurement */
+    ESP_LOGW(TAG, "MAX OUTPUT in %d s: take earphones out of your ears", MAX_WARN_SECONDS);
+    vTaskDelay(pdMS_TO_TICKS(MAX_WARN_SECONDS * 1000));
+    ESP_RETURN_ON_ERROR(esp_codec_dev_set_out_vol(dev, 100), TAG, "Volume setup failed");
+    ESP_LOGI(TAG, "MAX OUTPUT: 0 dBFS, 0 dB volume, %d s", MAX_SECONDS);
+    return write_tone(dev, INT16_MAX, MAX_SECONDS);
 }
 
 esp_err_t test_speaker(void)

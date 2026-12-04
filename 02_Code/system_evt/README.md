@@ -9,7 +9,7 @@ Hardware test firmware for the Smart_Speaker_0312 board (ESP32-WROVER-E-N8R8). I
 3. `JACK`: insert or remove the headphone plug when prompted.
 4. `I2C`: ES8311 and a second device, taken as ES7243, answer.
 5. `SDCARD`: write a text to `EVT_TEST.TXT` in 1-bit mode, read it back and compare. Needs a FAT card; it is never formatted, and the file stays on it.
-6. `SPEAKER`: plays a 1 kHz tone at four volume steps (-30, -20, -10 and 0 dB, set in the ES8311 over I2C). The operator checks that it gets louder at each step.
+6. `SPEAKER`: plays a 1 kHz tone at four volume steps (-30, -20, -10 and 0 dB, set in the ES8311 over I2C). The operator checks that it gets louder at each step. After a 3 s warning it plays 2 s of a full-scale (0 dBFS) tone at 0 dB volume, the largest clean output, for scope measurement. Keep earphones out of your ears for this step.
 7. `MIC`: speak or clap when prompted.
 8. `WIFI`: at least one access point is found.
 
