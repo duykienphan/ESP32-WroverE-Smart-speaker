@@ -1,3 +1,4 @@
+#include <limits.h>
 #include <stdlib.h>
 
 #include "esp_adc/adc_cali_scheme.h"
@@ -14,6 +15,7 @@
 #define STABLE_SAMPLES  3
 #define TOLERANCE_MV    180
 #define RELEASED_MV     2700
+#define OVERSAMPLE      32
 
 static const char *TAG = "TEST_KEYS";
 
@@ -31,25 +33,43 @@ static adc_oneshot_unit_handle_t s_adc;
 static adc_cali_handle_t s_cali;
 static adc_channel_t s_channel;
 
+/* Averages OVERSAMPLE readings; min/max show the noise span */
+static esp_err_t read_mv(int *mean, int *min, int *max)
+{
+    int sum = 0;
+    *min = INT_MAX;
+    *max = INT_MIN;
+
+    for (int i = 0; i < OVERSAMPLE; i++) {
+        int mv;
+        ESP_RETURN_ON_ERROR(adc_oneshot_get_calibrated_result(s_adc, s_cali, s_channel, &mv), TAG, "ADC read failed");
+        sum += mv;
+        *min = mv < *min ? mv : *min;
+        *max = mv > *max ? mv : *max;
+    }
+    *mean = sum / OVERSAMPLE;
+    return ESP_OK;
+}
+
 /* key_mv = 0 waits for release */
 static esp_err_t wait_for_level(int key_mv)
 {
     int stable = 0;
-    int mv = 0;
+    int mv = 0, min = 0, max = 0;
 
     for (int elapsed = 0; elapsed < TIMEOUT_MS; elapsed += POLL_MS) {
-        ESP_RETURN_ON_ERROR(adc_oneshot_get_calibrated_result(s_adc, s_cali, s_channel, &mv), TAG, "ADC read failed");
+        ESP_RETURN_ON_ERROR(read_mv(&mv, &min, &max), TAG, "ADC read failed");
 
         bool match = key_mv ? abs(mv - key_mv) <= TOLERANCE_MV : mv >= RELEASED_MV;
         stable = match ? stable + 1 : 0;
         if (stable == STABLE_SAMPLES) {
-            ESP_LOGI(TAG, "Read %d mV", mv);
+            ESP_LOGI(TAG, "Read %d mV (min %d, max %d)", mv, min, max);
             return ESP_OK;
         }
         vTaskDelay(pdMS_TO_TICKS(POLL_MS));
     }
 
-    ESP_LOGE(TAG, "Timeout, last reading %d mV", mv);
+    ESP_LOGE(TAG, "Timeout, last reading %d mV (min %d, max %d)", mv, min, max);
     return ESP_ERR_TIMEOUT;
 }
 

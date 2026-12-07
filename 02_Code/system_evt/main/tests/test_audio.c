@@ -5,8 +5,6 @@
 #include "esp_check.h"
 #include "esp_codec_dev.h"
 #include "esp_codec_dev_defaults.h"
-#include "freertos/FreeRTOS.h"
-#include "freertos/task.h"
 
 #include "audio_bus.h"
 #include "board.h"
@@ -15,8 +13,6 @@
 #define TONE_HZ             1000
 #define TONE_SECONDS        1       /* per volume step */
 #define TONE_AMPLITUDE      8000    /* -12 dBFS */
-#define MAX_SECONDS         2       /* full-scale burst; longer can overheat a small speaker */
-#define MAX_WARN_SECONDS    3
 #define RECORD_SECONDS      2
 #define SETTLE_BLOCKS       20      /* skipped while the ADC output settles */
 #define MIC_GAIN_DB         24.0f
@@ -122,13 +118,7 @@ static esp_err_t play_tone(esp_codec_dev_handle_t dev)
         ESP_LOGI(TAG, "Volume %d (%d dB)", s_volumes[step], s_volumes[step] / 2 - 50);
         ESP_RETURN_ON_ERROR(write_tone(dev, TONE_AMPLITUDE, TONE_SECONDS), TAG, "Tone");
     }
-
-    /* Full scale at 0 dB volume: the largest clean output, for scope measurement */
-    ESP_LOGW(TAG, "MAX OUTPUT in %d s: take earphones out of your ears", MAX_WARN_SECONDS);
-    vTaskDelay(pdMS_TO_TICKS(MAX_WARN_SECONDS * 1000));
-    ESP_RETURN_ON_ERROR(esp_codec_dev_set_out_vol(dev, 100), TAG, "Volume setup failed");
-    ESP_LOGI(TAG, "MAX OUTPUT: 0 dBFS, 0 dB volume, %d s", MAX_SECONDS);
-    return write_tone(dev, INT16_MAX, MAX_SECONDS);
+    return ESP_OK;
 }
 
 esp_err_t test_speaker(void)
