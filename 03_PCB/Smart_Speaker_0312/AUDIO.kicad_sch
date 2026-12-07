@@ -3440,7 +3440,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 100.33) (xy 44.45 100.33)
+			(xy 19.05 100.33) (xy 44.45 100.33)
 		)
 		(stroke
 			(width 0)
@@ -4540,7 +4540,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 55.88) (xy 168.91 55.88)
+			(xy 163.83 55.88) (xy 170.18 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4900,7 +4900,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 55.88) (xy 182.88 55.88)
+			(xy 175.26 55.88) (xy 182.88 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5389,7 +5389,7 @@
 		(uuid "13e2e25d-4d73-4a5f-a3bd-d26110f3d88e")
 	)
 	(label "ADC_I2S1_MCLK"
-		(at 22.86 100.33 0)
+		(at 19.05 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8595,7 +8595,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 171.45 55.88 270)
+		(at 172.72 55.88 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8605,7 +8605,7 @@
 		(dnp no)
 		(uuid "46b60147-4108-4ed8-8e70-217703d7df64")
 		(property "Reference" "R76"
-			(at 167.64 54.61 90)
+			(at 168.91 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8615,7 +8615,7 @@
 			)
 		)
 		(property "Value" "33R"
-			(at 175.26 54.61 90)
+			(at 176.53 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8625,7 +8625,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 171.45 55.88 0)
+			(at 172.72 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8636,7 +8636,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 55.88 0)
+			(at 172.72 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8647,7 +8647,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 171.45 55.88 0)
+			(at 172.72 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8658,7 +8658,7 @@
 			)
 		)
 		(property "JLC" "C23140"
-			(at 171.45 55.88 0)
+			(at 172.72 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8669,7 +8669,7 @@
 			)
 		)
 		(property "digikey" ""
-			(at 171.45 55.88 0)
+			(at 172.72 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
