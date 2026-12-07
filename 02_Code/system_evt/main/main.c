@@ -4,6 +4,7 @@
 #include "freertos/task.h"
 
 #include "board.h"
+#include "evt_log.h"
 #include "tests/tests.h"
 
 static const char *TAG = "EVT";
@@ -87,6 +88,7 @@ void app_main(void)
     evt_state_t state = STATE_LED;
 
     amplifier_off();
+    bool log_ok = evt_log_start() == ESP_OK;
 
     while (state != STATE_DONE) {
         switch (state) {
@@ -124,6 +126,10 @@ void app_main(void)
             break;
         case STATE_SUMMARY:
             print_summary();
+            /* One write per run, so the card is not written continuously */
+            if (log_ok) {
+                evt_log_save();
+            }
             state = STATE_DONE;
             break;
         case STATE_DONE:

@@ -43,9 +43,8 @@ static esp_err_t read_and_compare(void)
     return ESP_OK;
 }
 
-esp_err_t test_sdcard(void)
+static esp_err_t mount_card(sdmmc_card_t **card)
 {
-    sdmmc_card_t *card;
     sdmmc_host_t host = SDMMC_HOST_DEFAULT();
     sdmmc_slot_config_t slot = SDMMC_SLOT_CONFIG_DEFAULT();
     esp_vfs_fat_sdmmc_mount_config_t mount = {
@@ -57,7 +56,34 @@ esp_err_t test_sdcard(void)
     host.flags = SDMMC_HOST_FLAG_1BIT;
     slot.width = 1;
 
-    ESP_RETURN_ON_ERROR(esp_vfs_fat_sdmmc_mount(MOUNT_POINT, &host, &slot, &mount, &card), TAG, "Mount failed");
+    return esp_vfs_fat_sdmmc_mount(MOUNT_POINT, &host, &slot, &mount, card);
+}
+
+esp_err_t sdcard_append_file(const char *path, const void *data, size_t len)
+{
+    sdmmc_card_t *card;
+    ESP_RETURN_ON_ERROR(mount_card(&card), TAG, "Mount failed");
+
+    esp_err_t err = ESP_OK;
+    FILE *file = fopen(path, "a");
+    if (!file) {
+        ESP_LOGE(TAG, "Open %s failed", path);
+        err = ESP_FAIL;
+    } else {
+        size_t written = fwrite(data, 1, len, file);
+        if (fclose(file) != 0 || written != len) {
+            ESP_LOGE(TAG, "Write %s failed", path);
+            err = ESP_FAIL;
+        }
+    }
+    esp_vfs_fat_sdcard_unmount(MOUNT_POINT, card);
+    return err;
+}
+
+esp_err_t test_sdcard(void)
+{
+    sdmmc_card_t *card;
+    ESP_RETURN_ON_ERROR(mount_card(&card), TAG, "Mount failed");
 
     esp_err_t err = write_text();
     if (err == ESP_OK) {

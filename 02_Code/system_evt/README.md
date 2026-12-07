@@ -15,9 +15,14 @@ Hardware test firmware for the Smart_Speaker_0312 board (ESP32-WROVER-E-N8R8). I
 
 Results are `PASS`, `FAIL` or `CHECK` (the operator must judge).
 
+The whole UART log of a run is kept in PSRAM and appended to `EVT_LOG.TXT` on the card in one write after the summary, so the card is written once per run. Each run logs its reset reason first.
+
+The last 4 KB of the log is also kept in RTC memory. If a run resets before the summary (brownout, panic, watchdog), the next boot appends that tail to `EVT_LOG.TXT` under a `PREVIOUS RUN INTERRUPTED (<reason>)` header, in one write. At most 3 interrupted runs in a row are saved, so a reset loop does not write the card on every boot. A power-on reset clears RTC memory, so an interruption deep enough to cause one is not detected.
+
 ## Structure
 
 - `main/main.c`: test state machine and summary
+- `main/evt_log.c`: copies the log to RAM and saves it to the card
 - `main/tests/`: one file per test area, and the shared audio buses
 - `components/board/`: pin map
 

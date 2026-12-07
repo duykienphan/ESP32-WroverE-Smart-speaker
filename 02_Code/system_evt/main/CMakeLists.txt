@@ -1,4 +1,5 @@
 idf_component_register(SRCS "main.c"
+                            "evt_log.c"
                             "tests/audio_bus.c"
                             "tests/test_audio.c"
                             "tests/test_i2c.c"
